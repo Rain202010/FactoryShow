@@ -1,0 +1,817 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/f9kkfe",
+    "id": "f9kkfe",
+    "slide": 14,
+    "layoutId": "dde58e64-3893-455b-9cd5-80538a344f55",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "7fe9eb20-444c-47f0-adf6-a75744dd3059",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "PingFang SC"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "dde58e64-3893-455b-9cd5-80538a344f55",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "7fe9eb20-444c-47f0-adf6-a75744dd3059",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "7fe9eb20-444c-47f0-adf6-a75744dd3059",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0fepkzup",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#F5F9FF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bulwval8",
+      "id": "2",
+      "bbox": [
+        0,
+        0,
+        1280,
+        72
+      ],
+      "geometry": "rect",
+      "fillColor": "#0B3A82",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i9s36hcr",
+      "id": "3",
+      "bbox": [
+        0,
+        72,
+        1280,
+        5
+      ],
+      "geometry": "rect",
+      "fillColor": "#0E6FF2",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tovahoza",
+      "id": "4",
+      "bbox": [
+        46,
+        18,
+        900,
+        42
+      ],
+      "geometry": "rect",
+      "text": "六、配置权限边界",
+      "textPreview": "六、配置权限边界",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 28,
+        "typeface": "PingFang SC",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "六、配置权限边界"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "六、配置权限边界",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "typeface": "PingFang SC",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "六、配置权限边界",
+              "fontSize": 28,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/032lszqt",
+      "id": "5",
+      "bbox": [
+        970,
+        24,
+        260,
+        28
+      ],
+      "geometry": "rect",
+      "text": "实施人员协助与技术设置",
+      "textPreview": "实施人员协助与技术设置",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 14,
+        "typeface": "PingFang SC",
+        "color": "#D7E8FF",
+        "alignment": "right",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "实施人员协助与技术设置"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "实施人员协助与技术设置",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "PingFang SC",
+            "color": "#D7E8FF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "实施人员协助与技术设置",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#D7E8FF"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bi9s36hc",
+      "id": "6",
+      "bbox": [
+        46,
+        687,
+        1188,
+        20
+      ],
+      "geometry": "rect",
+      "text": "反应釜监控系统软件建设方案  ·  14",
+      "textPreview": "反应釜监控系统软件建设方案  ·  14",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 11,
+        "typeface": "PingFang SC",
+        "color": "#61789A",
+        "alignment": "right",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "反应釜监控系统软件建设方案  ·  14"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "反应釜监控系统软件建设方案  ·  14",
+          "resolvedTextStyle": {
+            "fontSize": 11,
+            "typeface": "PingFang SC",
+            "color": "#61789A",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "反应釜监控系统软件建设方案  ·  14",
+              "fontSize": 11,
+              "typeface": "PingFang SC",
+              "color": "#61789A"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ixczed8v",
+      "id": "7",
+      "bbox": [
+        55,
+        125,
+        570,
+        255
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#C9DCF5",
+      "lineWidth": 1
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tcj6tova",
+      "id": "8",
+      "bbox": [
+        55,
+        125,
+        8,
+        255
+      ],
+      "geometry": "rect",
+      "fillColor": "#E89B2C",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0rqd4vmt",
+      "id": "9",
+      "bbox": [
+        79,
+        143,
+        530,
+        30
+      ],
+      "geometry": "rect",
+      "text": "首次实施统一配置，后续由程序人员调整",
+      "textPreview": "首次实施统一配置，后续由程序人员调整",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 20,
+        "typeface": "PingFang SC",
+        "color": "#E89B2C",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "首次实施统一配置，后续由程序人员调整"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "首次实施统一配置，后续由程序人员调整",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "PingFang SC",
+            "color": "#E89B2C",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "首次实施统一配置，后续由程序人员调整",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#E89B2C",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i9s36hcr",
+      "id": "10",
+      "bbox": [
+        79,
+        183,
+        528,
+        183
+      ],
+      "geometry": "rect",
+      "text": "配方名称、适用反应釜、固定物料显示名称、原料罐与物料对应关系、工艺基准重量、加料开始判断阈值、加料停止稳定时间、RC-5转料判断参数、页面分组名称、历史数据保留时间。",
+      "textPreview": "配方名称、适用反应釜、固定物料显示名称、原料罐与物料对应关系、工艺基准重量、加料开始判断阈值、加料停止稳定时间、RC-5转料判断参数、页面分组名称、历史数据保留时间。",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18,
+        "typeface": "PingFang SC",
+        "color": "#16345F",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "配方名称、适用反应釜、固定物料显示名称、原料罐与物料对应"
+          },
+          {
+            "index": 2,
+            "text": "关系、工艺基准重量、加料开始判断阈值、加料停止稳定时间、R"
+          },
+          {
+            "index": 3,
+            "text": "C-5转料判断参数、页面分组名称、历史数据保留时间。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "配方名称、适用反应釜、固定物料显示名称、原料罐与物料对应关系、工艺基准重量、加料开始判断阈值、加料停止稳定时间、RC-5转料判断参数、页面分组名称、历史数据保留时间。",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "PingFang SC",
+            "color": "#16345F",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "配方名称、适用反应釜、固定物料显示名称、原料罐与物料对应关系、工艺基准重量、加料开始判断阈值、加料停止稳定时间、RC-5转料判断参数、页面分组名称、历史数据保留时间。",
+              "fontSize": 18,
+              "typeface": "PingFang SC",
+              "color": "#16345F"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bulwval8",
+      "id": "11",
+      "bbox": [
+        655,
+        125,
+        570,
+        255
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#C9DCF5",
+      "lineWidth": 1
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0fepkzup",
+      "id": "12",
+      "bbox": [
+        655,
+        125,
+        8,
+        255
+      ],
+      "geometry": "rect",
+      "fillColor": "#0B3A82",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/p0bi9s36",
+      "id": "13",
+      "bbox": [
+        679,
+        143,
+        530,
+        30
+      ],
+      "geometry": "rect",
+      "text": "仅限技术人员设置",
+      "textPreview": "仅限技术人员设置",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 20,
+        "typeface": "PingFang SC",
+        "color": "#0B3A82",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "仅限技术人员设置"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "仅限技术人员设置",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "PingFang SC",
+            "color": "#0B3A82",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "仅限技术人员设置",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#0B3A82",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ixczed8v",
+      "id": "14",
+      "bbox": [
+        679,
+        183,
+        528,
+        183
+      ],
+      "geometry": "rect",
+      "text": "串口或网络通讯方式、仪表通讯地址、波特率/校验位/停止位、Modbus寄存器、数据类型和字节顺序、重量温度缩放系数、数据有效范围、数据库路径与备份参数、软件启动与系统自启动。",
+      "textPreview": "串口或网络通讯方式、仪表通讯地址、波特率/校验位/停止位、Modbus寄存器、数据类型和字节顺序、重量温度缩放系数、数据有效范围、数据库路径与备份参数、软件启动与系统自启动。",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18,
+        "typeface": "PingFang SC",
+        "color": "#16345F",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "串口或网络通讯方式、仪表通讯地址、波特率/校验位/停止位、"
+          },
+          {
+            "index": 2,
+            "text": "Modbus寄存器、数据类型和字节顺序、重量温度缩放系数、数"
+          },
+          {
+            "index": 3,
+            "text": "据有效范围、数据库路径与备份参数、软件启动与系统自启动。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "串口或网络通讯方式、仪表通讯地址、波特率/校验位/停止位、Modbus寄存器、数据类型和字节顺序、重量温度缩放系数、数据有效范围、数据库路径与备份参数、软件启动与系统自启动。",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "PingFang SC",
+            "color": "#16345F",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "串口或网络通讯方式、仪表通讯地址、波特率/校验位/停止位、Modbus寄存器、数据类型和字节顺序、重量温度缩放系数、数据有效范围、数据库路径与备份参数、软件启动与系统自启动。",
+              "fontSize": 18,
+              "typeface": "PingFang SC",
+              "color": "#16345F"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bi9s36hc",
+      "id": "15",
+      "bbox": [
+        55,
+        420,
+        1170,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#EAF3FF",
+      "lineColor": "#C9DCF5",
+      "lineWidth": 1
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/032lszqt",
+      "id": "16",
+      "bbox": [
+        85,
+        445,
+        1110,
+        38
+      ],
+      "geometry": "rect",
+      "text": "配置完成后，页面结构和业务关系原则上固定，不在软件中开放重新配置。",
+      "textPreview": "配置完成后，页面结构和业务关系原则上固定，不在软件中开放重新配置。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 24,
+        "typeface": "PingFang SC",
+        "color": "#0B3A82",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "配置完成后，页面结构和业务关系原则上固定，不在软件中开放重新配置。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "配置完成后，页面结构和业务关系原则上固定，不在软件中开放重新配置。",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "typeface": "PingFang SC",
+            "color": "#0B3A82",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "配置完成后，页面结构和业务关系原则上固定，不在软件中开放重新配置。",
+              "fontSize": 24,
+              "typeface": "PingFang SC",
+              "color": "#0B3A82",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tovahoza",
+      "id": "17",
+      "bbox": [
+        95,
+        505,
+        1090,
+        50
+      ],
+      "geometry": "rect",
+      "text": "确需调整时，应由甲方提出需求，由程序开发人员同步修改页面管线、动画关系和程序逻辑；现场调试完成后的参数应先记录原值再调整。",
+      "textPreview": "确需调整时，应由甲方提出需求，由程序开发人员同步修改页面管线、动画关系和程序逻辑；现场调试完成后的参数应先记录原值再调整。",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18,
+        "typeface": "PingFang SC",
+        "color": "#16345F",
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "确需调整时，应由甲方提出需求，由程序开发人员同步修改页面管线、动画关系和程序逻辑；现场调试完成后的参数应先记录原值再调"
+          },
+          {
+            "index": 2,
+            "text": "整。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "确需调整时，应由甲方提出需求，由程序开发人员同步修改页面管线、动画关系和程序逻辑；现场调试完成后的参数应先记录原值再调整。",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "PingFang SC",
+            "color": "#16345F",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "确需调整时，应由甲方提出需求，由程序开发人员同步修改页面管线、动画关系和程序逻辑；现场调试完成后的参数应先记录原值再调整。",
+              "fontSize": 18,
+              "typeface": "PingFang SC",
+              "color": "#16345F"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

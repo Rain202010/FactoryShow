@@ -1,0 +1,621 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/ngj9wa",
+    "id": "ngj9wa",
+    "slide": 2,
+    "layoutId": "5397ef58-26d5-4d6c-88bf-46c85cde41bc",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "848d8b1a-17d6-452e-83b5-9576606f291b",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "PingFang SC"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "5397ef58-26d5-4d6c-88bf-46c85cde41bc",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "848d8b1a-17d6-452e-83b5-9576606f291b",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "848d8b1a-17d6-452e-83b5-9576606f291b",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c3ylc7u5",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ji5snelo",
+      "id": "2",
+      "bbox": [
+        0,
+        0,
+        1280,
+        68
+      ],
+      "geometry": "rect",
+      "fillColor": "#123D78",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxc3ylc7",
+      "id": "3",
+      "bbox": [
+        48,
+        17,
+        180,
+        34
+      ],
+      "geometry": "rect",
+      "text": "第一章",
+      "textPreview": "第一章",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "PingFang SC",
+        "color": "#DCEAFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "第一章"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "第一章",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "PingFang SC",
+            "color": "#DCEAFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "第一章",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#DCEAFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1cfa9w3m",
+      "id": "4",
+      "bbox": [
+        235,
+        12,
+        930,
+        44
+      ],
+      "geometry": "rect",
+      "text": "项目概述",
+      "textPreview": "项目概述",
+      "resolvedFontSize": 27,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 27,
+        "typeface": "PingFang SC",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "项目概述"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "项目概述",
+          "resolvedTextStyle": {
+            "fontSize": 27,
+            "typeface": "PingFang SC",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "项目概述",
+              "fontSize": 27,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/crmhk3q5",
+      "id": "5",
+      "bbox": [
+        48,
+        94,
+        6,
+        34
+      ],
+      "geometry": "rect",
+      "fillColor": "#2468B4",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j6tovaho",
+      "id": "6",
+      "bbox": [
+        68,
+        92,
+        1080,
+        38
+      ],
+      "geometry": "rect",
+      "text": "项目概述",
+      "textPreview": "项目概述",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 23,
+        "typeface": "PingFang SC",
+        "color": "#123D78",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "项目概述"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "项目概述",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "typeface": "PingFang SC",
+            "color": "#123D78",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "项目概述",
+              "fontSize": 23,
+              "typeface": "PingFang SC",
+              "color": "#123D78",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ulwval87",
+      "id": "7",
+      "bbox": [
+        48,
+        142,
+        1184,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#C9D7E8",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/18jqh0fe",
+      "id": "8",
+      "bbox": [
+        650,
+        687,
+        582,
+        18
+      ],
+      "geometry": "rect",
+      "text": "反应釜监控系统软件建设方案  |  V4.0  |  2",
+      "textPreview": "反应釜监控系统软件建设方案  |  V4.0  |  2",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 10,
+        "typeface": "PingFang SC",
+        "color": "#65758A",
+        "alignment": "right",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "反应釜监控系统软件建设方案  |  V4.0  |  2"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "反应釜监控系统软件建设方案  |  V4.0  |  2",
+          "resolvedTextStyle": {
+            "fontSize": 10,
+            "typeface": "PingFang SC",
+            "color": "#65758A",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "反应釜监控系统软件建设方案  |  V4.0  |  2",
+              "fontSize": 10,
+              "typeface": "PingFang SC",
+              "color": "#65758A"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8nqxs72x",
+      "id": "9",
+      "bbox": [
+        68,
+        180,
+        1135,
+        125
+      ],
+      "geometry": "rect",
+      "text": "本系统部署在生产现场电脑上，通过采集现有反应釜的重量、温度数据，以工艺流程图的方式展示反应釜、原料罐、管线、阀门、搅拌及物料变化情况，同时提供历史趋势、历史记录和配方维护等功能。",
+      "textPreview": "本系统部署在生产现场电脑上，通过采集现有反应釜的重量、温度数据，以工艺流程图的方式展示反应釜、原料罐、管线、阀门、搅拌及物料变化情况，同时提供历史趋势、历史记录和配方维护等功能。",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 23,
+        "typeface": "PingFang SC",
+        "color": "#1C2D43",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "本系统部署在生产现场电脑上，通过采集现有反应釜的重量、温度数据，以工艺流程图的方式展示反应釜、原"
+          },
+          {
+            "index": 2,
+            "text": "料罐、管线、阀门、搅拌及物料变化情况，同时提供历史趋势、历史记录和配方维护等功能。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "本系统部署在生产现场电脑上，通过采集现有反应釜的重量、温度数据，以工艺流程图的方式展示反应釜、原料罐、管线、阀门、搅拌及物料变化情况，同时提供历史趋势、历史记录和配方维护等功能。",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "typeface": "PingFang SC",
+            "color": "#1C2D43",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "本系统部署在生产现场电脑上，通过采集现有反应釜的重量、温度数据，以工艺流程图的方式展示反应釜、原料罐、管线、阀门、搅拌及物料变化情况，同时提供历史趋势、历史记录和配方维护等功能。",
+              "fontSize": 23,
+              "typeface": "PingFang SC",
+              "color": "#1C2D43"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "10",
+      "bbox": [
+        68,
+        350,
+        1135,
+        105
+      ],
+      "geometry": "rect",
+      "text": "系统以“数据采集、状态展示、过程记录和历史查询”为主要建设目标，不直接控制现场阀门、电机、泵等生产设备。",
+      "textPreview": "系统以“数据采集、状态展示、过程记录和历史查询”为主要建设目标，不直接控制现场阀门、电机、泵等生产设备。",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 23,
+        "typeface": "PingFang SC",
+        "color": "#1C2D43",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "系统以“数据采集、状态展示、过程记录和历史查询”为主要建设目标，不直接控制现场阀门、电机、泵等生产"
+          },
+          {
+            "index": 2,
+            "text": "设备。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "系统以“数据采集、状态展示、过程记录和历史查询”为主要建设目标，不直接控制现场阀门、电机、泵等生产设备。",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "typeface": "PingFang SC",
+            "color": "#1C2D43",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "系统以“数据采集、状态展示、过程记录和历史查询”为主要建设目标，不直接控制现场阀门、电机、泵等生产设备。",
+              "fontSize": 23,
+              "typeface": "PingFang SC",
+              "color": "#1C2D43"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z61032ls",
+      "id": "11",
+      "bbox": [
+        62,
+        520,
+        1156,
+        82
+      ],
+      "geometry": "rect",
+      "fillColor": "#EEF4FB",
+      "lineColor": "#C9D7E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/orytsvu9",
+      "id": "12",
+      "bbox": [
+        86,
+        534,
+        1108,
+        54
+      ],
+      "geometry": "rect",
+      "text": "系统部署方式：生产现场电脑单机运行；软件定位：监控、展示、记录和查询，不直接控制生产设备。",
+      "textPreview": "系统部署方式：生产现场电脑单机运行；软件定位：监控、展示、记录和查询，不直接控制生产设备。",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "PingFang SC",
+        "color": "#1C2D43",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "系统部署方式：生产现场电脑单机运行；软件定位：监控、展示、记录和查询，不直接控制生产设备。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "系统部署方式：生产现场电脑单机运行；软件定位：监控、展示、记录和查询，不直接控制生产设备。",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "PingFang SC",
+            "color": "#1C2D43",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "系统部署方式：生产现场电脑单机运行；软件定位：监控、展示、记录和查询，不直接控制生产设备。",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#1C2D43"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}
